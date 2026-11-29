@@ -1,0 +1,11 @@
+pandas
+numpy
+geopandas
+shapely
+duckdb
+matplotlib
+contextily
+openpyxl
+python-docx
+nbformat
+jupyter
